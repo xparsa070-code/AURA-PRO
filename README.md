@@ -1,439 +1,699 @@
-<div align="center"><img src="https://capsule-render.vercel.app/api?type=waving&color=0:050816,50:312e81,100:06b6d4&height=180&section=header&text=AURA-PRO&fontSize=65&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Beyond%20the%20Ordinary%20Audio%20Experience&descSize=15&descAlignY=60" width="100%" /><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=15&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=600&lines=Advanced+Audio+Processing;Native+Audio+Engine;DSP+%7C+WebAssembly+%7C+Electron;Engineered+for+Audio+Enthusiasts" />AURA-PRO 7.5.0
 
-Advanced Audio Player & Processing Environment
+![AURA Header](https://capsule-render.vercel.app/api?type=waving&color=0:050816,45:312e81,100:06b6d4&height=190&section=header&text=AURA-PRO&fontSize=65&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Advanced%20Audio%20Processing%20Environment&descSize=15&descAlignY=60)
 
-""Stars" (https://img.shields.io/github/stars/xparsa070-code/AURA-PRO?style=for-the-badge&logo=github&color=yellow)" (https://github.com/xparsa070-code/AURA-PRO/stargazers)
-""Forks" (https://img.shields.io/github/forks/xparsa070-code/AURA-PRO?style=for-the-badge&logo=github)" (https://github.com/xparsa070-code/AURA-PRO/forks)
-""Watchers" (https://img.shields.io/github/watchers/xparsa070-code/AURA-PRO?style=for-the-badge&logo=github)" (https://github.com/xparsa070-code/AURA-PRO/watchers)
-""Followers" (https://img.shields.io/github/followers/xparsa070-code?style=for-the-badge&logo=github)" (https://github.com/xparsa070-code)
+![Typing](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=16&duration=2800&pause=900&color=38BDF8&center=true&vCenter=true&width=650&lines=Beyond+Music+Playback.;Advanced+Native+Audio+Engine.;DSP+%7C+WebAssembly+%7C+Electron.;Engineered+for+Audio+Enthusiasts.)
 
-"Version" (https://img.shields.io/badge/Version-7.5.0-6366f1?style=flat-square)
-"Electron" (https://img.shields.io/badge/Electron-31-blue?style=flat-square&logo=electron)
-"WebAssembly" (https://img.shields.io/badge/WebAssembly-Enabled-654ff0?style=flat-square&logo=webassembly)
-"Platform" (https://img.shields.io/badge/Desktop-Windows-0078D4?style=flat-square&logo=windows)
+# AURA-PRO 7.5.0
 
-English | فارسی
+### Advanced Audio Player & Processing Environment
 
-"🌐 Online Project" (https://xparsa070-code.github.io/AURA-PRO/) · "⭐ Star on GitHub" (https://github.com/xparsa070-code/AURA-PRO)
+[![Stars](https://img.shields.io/github/stars/xparsa070-code/AURA-PRO?style=for-the-badge&logo=github&color=yellow)](https://github.com/xparsa070-code/AURA-PRO/stargazers)
+[![Forks](https://img.shields.io/github/forks/xparsa070-code/AURA-PRO?style=for-the-badge&logo=github)](https://github.com/xparsa070-code/AURA-PRO/forks)
+[![Watchers](https://img.shields.io/github/watchers/xparsa070-code/AURA-PRO?style=for-the-badge&logo=github)](https://github.com/xparsa070-code/AURA-PRO/watchers)
+[![Followers](https://img.shields.io/github/followers/xparsa070-code?style=for-the-badge&logo=github&label=Developer%20Followers)](https://github.com/xparsa070-code)
 
-</div>---
+![Version](https://img.shields.io/badge/Version-7.5.0-6366f1?style=flat-square)
+![Electron](https://img.shields.io/badge/Electron-31-blue?style=flat-square&logo=electron)
+![WebAssembly](https://img.shields.io/badge/WebAssembly-Enabled-654ff0?style=flat-square&logo=webassembly)
+![Platform](https://img.shields.io/badge/Platform-Windows-0078D4?style=flat-square&logo=windows)
 
-🇬🇧 English
+**English | فارسی**
 
-🚀 About AURA-PRO
+[🌐 Online Project](https://xparsa070-code.github.io/AURA-PRO/) • [⭐ Star Repository](https://github.com/xparsa070-code/AURA-PRO) • [🐛 Report a Bug](https://github.com/xparsa070-code/AURA-PRO/issues)
 
-AURA-PRO is an advanced audio player and processing environment designed to bring multiple audio technologies together in one desktop application.
+---
 
-It combines a dedicated Native audio engine, Web Audio processing, DSP tools, WebAssembly acceleration, professional audio analysis, microphone processing, mixing and mastering tools, and immersive visual experiences.
+# English
 
-AURA-PRO is more than a music player. It's an audio processing environment.
+## 🚀 About AURA-PRO
 
-✨ Main Highlights
+AURA-PRO is an advanced audio player and processing environment designed to go beyond traditional music playback.
 
-🎚️ Advanced Equalizer & DSP
+It brings together a dedicated Native audio engine, Web Audio processing, advanced DSP, WebAssembly acceleration, professional audio analysis, microphone processing, mixing and mastering tools, and immersive visual experiences.
+
+The project focuses on audio quality, processing precision, flexibility, and a customizable user experience.
+
+**AURA-PRO — Beyond the Ordinary Audio Experience.**
+
+## ✨ Main Features
+
+### 🎚️ 1. Advanced Equalizer & DSP
 
 - Up to 64-band equalizer.
 - 40 distributed DSP macros.
 - Advanced frequency shaping.
-- Bass, vocal, treble and clarity controls.
+- Bass enhancement and control.
+- Vocal presence and clarity adjustments.
+- Treble and high-frequency enhancement.
+- EQ curve management.
+- Enable/disable and restore controls.
 - Automatic EQ headroom compensation.
-- Smooth filter coefficient transitions.
 
-🔊 Advanced Audio Processing
+### 🔊 2. Advanced Audio Effects
 
-- 20+ advanced audio effects.
-- Distortion and Tape Saturation.
-- Sound+ Exciter.
-- Advanced filtering.
+- Distortion.
+- Tape Saturation.
+- Soft Clipping.
+- Sound+ Clarity Exciter.
+- Advanced FX filters.
 - Wet/Dry control.
-- Smooth real-time parameter transitions.
+- Smooth parameter transitions.
+- Anti-aliasing improvements using ADAA.
 - 4× oversampling for selected Web Audio Waveshapers.
 
-⚡ Native Audio Engine
+### ⚡ 3. Native Audio Engine
 
-- Dedicated Native processing architecture.
-- Real-time DSP processing.
+- Dedicated Native audio processing engine.
+- Real-time PCM processing.
 - Native and Web Audio processing paths.
 - Advanced filter processing.
+- Smooth filter coefficient transitions.
 - Output protection against invalid floating-point samples.
-- Smooth processing parameter transitions.
+- EQ headroom management.
+- Optimized processing paths.
 
-🧠 WebAssembly Acceleration
+### 🧠 4. WebAssembly Acceleration
 
 - C-based audio kernels.
 - WebAssembly processing.
-- FFT and IFFT.
+- FFT and IFFT operations.
 - Sinc/Kaiser resampling.
 - WSOLA time stretching.
 - Block-based EQ processing.
 - JavaScript fallback paths.
+- Native integration with the existing audio architecture.
 
-🎤 AURA Mic Studio
+### 🎤 5. AURA Mic Studio
 
 - Microphone input processing.
-- Noise Gate.
+- 8 mirrored controls connected to microphone processing.
+- 25 microphone presets and quick values.
+- Noise Gate controls.
 - High-pass and Low-pass filters.
-- Compressor controls.
-- Input Gain and monitoring.
+- Compressor settings.
+- Input Gain.
+- Monitoring controls.
 - Polarity control.
 - Clip protection.
 
-📊 Professional Audio Analysis
+### 📊 6. Professional Audio Analysis
+
+25 local audio analysis metrics, including:
 
 - LUFS measurement.
-- RMS analysis.
 - Sample Peak.
 - Estimated True Peak.
+- RMS.
 - Crest Factor.
+- Clipping analysis.
+- DC Offset.
 - Stereo Correlation.
 - Stereo Width.
 - Frequency energy analysis.
-- BPM and musical key detection.
-- Clipping analysis.
+- Spectral Centroid.
+- Spectral Rolloff.
+- Zero Crossing Rate.
+- Silence Ratio.
+- Channel Balance.
+- BPM detection.
+- Musical Key detection.
+- Mono Compatibility.
+- Approximate Dynamic Range.
+- Transient Density.
 
-🎛️ Mixing & Mastering
+Analysis reports can also be exported.
 
-- 25 mixing and mastering presets.
-- Rap and Hip-Hop profiles.
-- Trap and Bass profiles.
-- Pop, Rock, Jazz and Classical profiles.
-- Podcast processing.
-- Dynamic preservation.
-- Headroom-aware configurations.
+### 🎛️ 7. Mixing & Mastering
 
-🌌 Immersive Visual Experience
+25 distributed mastering presets.
+
+Includes profiles for:
+
+- Streaming.
+- Podcast and Speech.
+- Rap and Hip-Hop.
+- Trap and Bass.
+- Pop.
+- Rock.
+- Classical.
+- Jazz.
+- Electronic and EDM.
+- Lo-fi.
+- Acoustic.
+- Vocal-focused processing.
+- Bass-safe playback.
+- Stereo Width.
+- Mono Compatibility.
+- Transient Punch.
+- Dynamic Preservation.
+- Warm and Bright mastering.
+- Safe Headroom.
+
+### 🌌 8. Immersive Visual Experience
 
 - 3D Black Hole environment.
 - Interactive visual elements.
 - Audio-reactive visualizations.
 - WebGL rendering.
-- GPU-assisted visual processing.
+- WebAssembly-accelerated particle calculations.
+- JavaScript fallback for particle calculations.
+- GPU-based shader rendering.
 
-📚 Smart Music Library
+### 📚 9. Smart Music Library
+
+20 distributed library operations, including:
 
 - Metadata editing.
-- Track organization.
-- Favorites and tags.
+- Genre and release year management.
+- Rating management.
+- Favorites.
+- Tag management.
+- Duplicate tag cleanup.
+- Track title cleanup.
+- Sorting by title, artist, album and year.
 - Duplicate-track reports.
-- Advanced sorting.
-- Playlist management.
+- Missing metadata reports.
 
-🛠️ Professional Export Tools
+### 🛠️ 10. Professional Tools & Export
 
-- 16-bit WAV.
-- 24-bit WAV.
-- 32-bit floating-point WAV.
-- JSON and CSV reports.
-- EQ preset import/export.
-- Mastering preset import/export.
+25 distributed tools across different application sections.
+
+Supported operations include:
+
+- 16-bit WAV export.
+- 24-bit WAV export.
+- 32-bit floating-point WAV export.
+- CSV metadata export.
+- JSON metadata export.
+- M3U playlist export.
+- CUE generation.
+- Audio analysis reports.
+- Waveform PNG export.
+- EQ preset export/import.
+- Mastering preset export/import.
 - Settings backup and restore.
+- Original track file access.
+- Microphone recording export.
+- SHA-256 checksum.
 - A/B audio comparison.
+- Storage inspection.
 
-🌍 Language & Speech Tools
+### 🌍 11. Translation & Speech
 
-- Persian ↔ English translation.
+- Persian to English translation.
+- English to Persian translation.
 - Automatic language detection.
-- Text proofreading.
+- Formal and natural translation.
+- Technical translation.
+- Grammar proofreading.
+- Subtitle-aware translation.
+- Bilingual glossary generation.
 - Speech-to-text.
 - Text-to-speech.
 
-Translation requires a compatible Gemini API key and internet access.
+**Requirements:** Translation requires a valid Gemini API key and internet access. Speech capabilities depend on the available Chromium/Electron speech services and installed language resources.
 
-📦 200 Distributed Tools
+---
 
-AURA-PRO organizes 200 callable tools, presets and configurations across eight major sections.
+## 📦 200 Distributed Tools
 
-Category| Count
-DSP & Audio Effects| 40
-Microphone Processing| 25
-Audio Analysis| 25
-Translation & Speech| 20
-Music Library & Metadata| 20
-Mixing & Mastering| 25
-UI & Personalization| 20
-Professional Tools & Export| 25
-Total| 200
+AURA-PRO organizes 200 callable tools, presets, operations and configurations across eight major sections.
 
-These are distributed tools and configurations, not 200 independent processing engines.
+| Category | Count |
+|---|---:|
+| DSP & Audio Effects | 40 |
+| Microphone Processing | 25 |
+| Audio Analysis | 25 |
+| Translation & Speech | 20 |
+| Music Library & Metadata | 20 |
+| Mixing & Mastering | 25 |
+| UI & Personalization | 20 |
+| Professional Tools & Export | 25 |
+| **TOTAL** | **200** |
 
-🧬 Technology Stack
+**Important:** The number 200 represents distributed tools and configurations, not 200 independent DSP engines or AI models.
 
-Technology| Purpose
-JavaScript| Application logic and audio processing
-HTML5| Application interface
-CSS3| UI and visual effects
-C| Audio processing kernels
-WebAssembly| Accelerated computations
-Electron| Desktop application
-Web Audio API| Audio processing
-WebGL| 3D visual rendering
-Node.js| Runtime and development tools
+---
 
-🔬 Version 7.5.0 — DSP Quality Upgrade
+## 🔬 Version 7.5.0 — DSP Quality Upgrade
 
-The 7.5.0 release focuses on audio processing quality and smoother real-time behavior.
+Version 7.5.0 focuses on improving processing quality, reducing unwanted aliasing, and making real-time parameter changes smoother.
 
-Key improvements:
+### Major Improvements
 
-- ADAA first-order saturation for tanh-based processing.
-- ADAA cubic saturation for Sound+ Exciter.
+- First-order ADAA for Native tanh-based Distortion and Tape Saturation.
+- ADAA cubic saturation for Sound+ Clarity Exciter.
 - Automatic Native EQ headroom compensation.
-- Web Audio EQ and Tone headroom compensation.
+- Web Audio EQ, Tone and DBFB headroom compensation.
+- Preamp-aware Web Audio headroom calculation.
 - Smooth Native filter coefficient transitions.
-- Smooth Web Audio parameter and Wet/Dry ramps.
+- Smooth Web Audio AudioParam transitions.
+- Smooth Wet/Dry transitions.
 - 4× oversampling for selected Web Audio Waveshapers.
 - Additional DSP quality regression tests.
 - No new package dependencies.
 
-🧪 Automated Testing
+### Performance Benchmark
 
-"Tests" (https://img.shields.io/badge/Automated_Tests-198_Passed-success?style=for-the-badge)
+Node.js Engine.render benchmark, comparing version 7.4.0 with 7.5.0:
 
-Result| Count
-Passed| 198
-Failed| 0
-Skipped| 0
+| Scenario | 7.4.0 | 7.5.0 |
+|---|---:|---:|
+| EQ + Tone | 0.778 ms | 0.633 ms |
+| Advanced Filters | 1.430 ms | 1.418 ms |
+| Distortion | 0.916 ms | 1.040 ms |
+| Full 20-FX Rack | 7.401 ms | 7.219 ms |
 
-Test environment: Node.js v22.16.0.
+*Values represent median render time in a controlled Node.js benchmark, not total application CPU usage or real-time Windows hardware performance.*
 
-Automated test success does not imply hardware-level audio validation. A Windows EXE build and real-device audio testing were not performed in the reported validation environment.
+---
 
-🌐 Project Availability
+## 🧪 Automated Testing
 
-AURA-PRO currently has an online project page.
+![Tests](https://img.shields.io/badge/Automated_Tests-198_Passed-success?style=for-the-badge)
 
-The online page and the complete desktop application are separate releases.
+| Test Result | Count |
+|---|---:|
+| Passed | 198 |
+| Failed | 0 |
+| Skipped | 0 |
 
-Version| Availability
-Online project page| Public
-Complete desktop source package 7.5.0| Not publicly released yet
-Windows desktop distribution| Not publicly released yet
+- Node.js v22.16.0.
+- Full automated test suite.
+- DSP quality regression tests.
+- WASM/JavaScript parity tests.
+- Source validation.
+- EQ and FX processing tests.
+- Remix and audio encoding tests.
 
-The complete desktop package is currently not available for public download.
+**Validation limitations:**
 
-🔗 Official Links
+- Windows EXE build was not performed in the reported test environment.
+- Electron desktop execution was not validated there.
+- Real-device microphone and audio hardware testing was not performed.
+- Actual listening tests were not performed as part of this automated validation.
 
-- "GitHub Repository" (https://github.com/xparsa070-code/AURA-PRO)
-- "Online Project Page" (https://xparsa070-code.github.io/AURA-PRO/)
-- "GitHub Stars" (https://github.com/xparsa070-code/AURA-PRO/stargazers)
-- "Report an Issue" (https://github.com/xparsa070-code/AURA-PRO/issues)
+---
 
-⭐ Support AURA-PRO
+## 🧬 Technology Stack
 
-If you like the project:
+| Technology | Usage |
+|---|---|
+| JavaScript | Application logic and processing |
+| HTML5 | Application interface |
+| CSS3 | UI and visual effects |
+| C | Audio processing kernels |
+| WebAssembly | Accelerated computations |
+| Electron | Desktop application architecture |
+| Web Audio API | Audio processing |
+| WebGL | 3D graphics |
+| Node.js | Runtime and development tools |
 
-- ⭐ Star the repository.
+---
+
+## 🖥️ Platform & Availability
+
+AURA-PRO has an online project page and a separate desktop application package.
+
+These are two different things.
+
+| Component | Current Status |
+|---|---|
+| Online project page | Public |
+| Complete desktop ZIP 7.5.0 | Not publicly released |
+| Windows Portable EXE | Not publicly released |
+| Full desktop package download | Not currently available |
+
+The online project page is a public landing/index page. It does not represent the complete desktop application or provide all Native processing capabilities.
+
+**The complete desktop package has not been uploaded for public distribution yet.**
+
+---
+
+## 🔗 Official Links
+
+- [GitHub Repository](https://github.com/xparsa070-code/AURA-PRO)
+- [Online Project Page](https://xparsa070-code.github.io/AURA-PRO/)
+- [GitHub Stars](https://github.com/xparsa070-code/AURA-PRO/stargazers)
+- [GitHub Issues](https://github.com/xparsa070-code/AURA-PRO/issues)
+- [Developer Profile](https://github.com/xparsa070-code)
+
+---
+
+## ⭐ Support the Project
+
+If you find AURA-PRO interesting:
+
+- ⭐ Star the GitHub repository.
 - 🍴 Fork the public repository.
 - 👀 Watch future development.
+- 🐛 Report bugs.
 - 💡 Share suggestions and ideas.
 
-Every star helps AURA-PRO reach more people.
+Every star helps the project become more visible.
 
-<div align="center">Engineered with curiosity. Built with passion.
+---
 
-AURA-PRO
+# فارسی 🇮🇷
 
-Beyond the Ordinary Audio Experience.
-
-</div>---
-
-🇮🇷 فارسی
-
-🚀 معرفی AURA-PRO
+## 🚀 معرفی AURA-PRO
 
 AURA-PRO یک محیط پیشرفتهٔ پخش و پردازش صوت است که با هدف فراتر رفتن از یک موزیک‌پلیر معمولی توسعه داده شده است.
 
-این پروژه موتور اختصاصی پردازش Native، پردازش Web Audio، ابزارهای DSP، شتاب‌دهی WebAssembly، تحلیل حرفه‌ای صدا، استودیوی میکروفون، ابزارهای میکس و مسترینگ و جلوه‌های بصری سه‌بعدی را در یک برنامهٔ دسکتاپ گردآوری می‌کند.
+این پروژه مجموعه‌ای از فناوری‌های پردازش صوت را در یک محیط دسکتاپ گردآوری می‌کند:
 
-AURA-PRO فقط یک موزیک‌پلیر نیست؛ یک محیط پردازش صوت است.
+- موتور اختصاصی پردازش Native.
+- پردازش Web Audio.
+- ابزارهای DSP.
+- شتاب‌دهی WebAssembly.
+- تحلیل حرفه‌ای صدا.
+- استودیوی پردازش میکروفون.
+- ابزارهای میکس و مسترینگ.
+- جلوه‌های بصری سه‌بعدی.
 
-✨ برجسته‌ترین قابلیت‌ها
+هدف اصلی AURA-PRO ارائهٔ کنترل بیشتر، انعطاف‌پذیری بالاتر و کیفیت پردازش دقیق‌تر است.
 
-🎚️ اکولایزر و DSP
+**AURA-PRO؛ فراتر از تجربهٔ معمول موسیقی.**
+
+## ✨ مهم‌ترین قابلیت‌ها
+
+### 🎚️ ۱. اکولایزر و DSP پیشرفته
 
 - اکولایزر تا ۶۴ باند.
-- ۴۰ ماکروی پردازش DSP.
-- تنظیم دقیق فرکانس‌ها.
-- کنترل بیس، وکال، تریبل و وضوح.
-- جبران خودکار Headroom در EQ.
-- تغییر نرم ضرایب فیلترها.
+- ۴۰ ماکروی DSP توزیع‌شده.
+- شکل‌دهی دقیق فرکانس‌ها.
+- کنترل و تقویت بیس.
+- تنظیم حضور و وضوح وکال.
+- بهبود فرکانس‌های بالا.
+- مدیریت منحنی EQ.
+- کلید روشن/خاموش و بازگردانی تغییرات.
+- جبران خودکار Headroom.
 
-🔊 پردازش پیشرفتهٔ صوت
+### 🔊 ۲. افکت‌های صوتی پیشرفته
 
-- بیش از ۲۰ افکت صوتی پیشرفته.
-- Distortion و Tape Saturation.
-- Sound+ Exciter.
-- فیلترهای پیشرفته.
+- Distortion.
+- Tape Saturation.
+- Soft Clipping.
+- Sound+ Clarity Exciter.
+- فیلترهای پیشرفته FX.
 - کنترل Wet/Dry.
-- تغییر نرم پارامترهای پردازش زنده.
+- تغییر نرم پارامترها.
+- کاهش Aliasing با ADAA.
 - Oversampling چهاربرابری برای Waveshaperهای منتخب Web Audio.
 
-⚡ موتور Native
+### ⚡ ۳. موتور پردازش Native
 
-- معماری اختصاصی پردازش صوت.
-- پردازش زندهٔ DSP.
+- موتور اختصاصی پردازش صوت.
+- پردازش زندهٔ PCM.
 - مسیرهای Native و Web Audio.
 - پردازش فیلترهای پیشرفته.
+- تغییر تدریجی ضرایب فیلترها.
 - محافظت خروجی در برابر نمونه‌های عددی نامعتبر.
-- تغییرات نرم پارامترهای پردازشی.
+- مدیریت Headroom اکولایزر.
+- مسیرهای پردازشی بهینه‌شده.
 
-🧠 شتاب‌دهی WebAssembly
+### 🧠 ۴. شتاب‌دهی WebAssembly
 
 - هسته‌های صوتی مبتنی بر C.
 - پردازش WebAssembly.
-- FFT و IFFT.
+- عملیات FFT و IFFT.
 - بازنمونه‌برداری Sinc/Kaiser.
 - تغییر سرعت WSOLA.
 - پردازش بلوکی EQ.
 - مسیر جایگزین JavaScript.
+- یکپارچگی با معماری موتور صوتی.
 
-🎤 استودیوی میکروفون
+### 🎤 ۵. استودیوی میکروفون AURA
 
 - پردازش ورودی میکروفون.
+- ۸ کلید آینه‌ای متصل به کنترل‌های پردازش.
+- ۲۵ پریست و مقدار سریع میکروفون.
 - Noise Gate.
 - فیلترهای High-pass و Low-pass.
-- کنترل کمپرسور.
-- تنظیم Gain و مانیتورینگ.
+- تنظیمات کمپرسور.
+- Input Gain.
+- مانیتورینگ.
 - کنترل قطبیت.
 - محافظت از قله‌های صدا.
 
-📊 تحلیل حرفه‌ای موسیقی
+### 📊 ۶. تحلیل حرفه‌ای موسیقی
 
-- اندازه‌گیری LUFS.
-- تحلیل RMS.
+۲۵ شاخص تحلیل محلی سیگنال، شامل:
+
+- LUFS.
 - Sample Peak.
 - True Peak تخمینی.
+- RMS.
 - Crest Factor.
+- تحلیل Clipping.
+- DC Offset.
 - Stereo Correlation.
 - Stereo Width.
 - تحلیل انرژی فرکانسی.
-- تشخیص BPM و گام موسیقی.
-- تحلیل Clipping.
+- Spectral Centroid.
+- Spectral Rolloff.
+- Zero Crossing Rate.
+- Silence Ratio.
+- Channel Balance.
+- تشخیص BPM.
+- تشخیص گام موسیقی.
+- Mono Compatibility.
+- دامنهٔ دینامیکی تقریبی.
+- چگالی ترنزینت.
 
-🎛️ میکس و مسترینگ
+امکان تهیه و خروجی گرفتن گزارش تحلیل نیز وجود دارد.
 
-- ۲۵ پریست میکس و مسترینگ.
-- پروفایل Rap و Hip-Hop.
-- تنظیمات Trap و Bass.
-- پروفایل Pop، Rock، Jazz و Classical.
-- پردازش Podcast.
+### 🎛️ ۷. میکس و مسترینگ
+
+۲۵ پریست توزیع‌شدهٔ میکس و مسترینگ:
+
+- استریم.
+- گفتار و پادکست.
+- Rap و Hip-Hop.
+- Trap و Bass.
+- Pop.
+- Rock.
+- Classical.
+- Jazz.
+- Electronic و EDM.
+- Lo-fi.
+- Acoustic.
+- پردازش متمرکز بر وکال.
+- پخش ایمن بیس.
+- Stereo Width.
+- Mono Compatibility.
+- کنترل ترنزینت.
 - حفظ داینامیک.
+- مسترینگ گرم و روشن.
 - مدیریت Headroom.
 
-🌌 تجربهٔ بصری سه‌بعدی
+### 🌌 ۸. تجربهٔ بصری سه‌بعدی
 
 - محیط سه‌بعدی سیاه‌چاله.
 - جلوه‌های بصری تعاملی.
 - ویژوالایزرهای واکنش‌گرا به موسیقی.
 - رندر WebGL.
-- پردازش گرافیکی با کمک GPU.
+- محاسبات ذرات با شتاب WebAssembly.
+- مسیر جایگزین JavaScript.
+- رندر Shader با GPU.
 
-📚 کتابخانهٔ هوشمند موسیقی
+### 📚 ۹. کتابخانهٔ هوشمند موسیقی
+
+۲۰ عملیات توزیع‌شده برای مدیریت کتابخانه:
 
 - ویرایش Metadata.
-- مدیریت آهنگ‌ها.
-- علاقه‌مندی‌ها و تگ‌ها.
+- مدیریت ژانر و سال انتشار.
+- مدیریت امتیاز آهنگ‌ها.
+- علاقه‌مندی‌ها.
+- مدیریت تگ‌ها.
+- پاک‌سازی تگ‌های تکراری.
+- پاک‌سازی عنوان آهنگ‌ها.
+- مرتب‌سازی بر اساس عنوان، هنرمند، آلبوم و سال.
 - گزارش آهنگ‌های تکراری.
-- مرتب‌سازی پیشرفته.
-- مدیریت Playlist.
+- گزارش متادیتای ناقص.
 
-🛠️ ابزارهای خروجی حرفه‌ای
+### 🛠️ ۱۰. ابزارهای حرفه‌ای و خروجی
+
+۲۵ ابزار توزیع‌شده در بخش‌های مختلف برنامه:
 
 - خروجی WAV شانزده‌بیتی.
 - خروجی WAV بیست‌وچهاربیتی.
 - خروجی WAV شناور ۳۲بیتی.
-- گزارش‌های JSON و CSV.
+- خروجی CSV و JSON متادیتا.
+- خروجی Playlist با فرمت M3U.
+- ساخت CUE.
+- گزارش تحلیل صوتی.
+- خروجی Waveform به PNG.
 - ورود و خروجی تنظیمات EQ.
 - ورود و خروجی تنظیمات Mastering.
 - پشتیبان‌گیری و بازیابی تنظیمات.
+- دسترسی به فایل اصلی آهنگ.
+- خروجی ضبط میکروفون.
+- محاسبه SHA-256.
 - مقایسهٔ A/B صدای خام و پردازش‌شده.
+- بررسی فضای ذخیره‌سازی.
 
-🌍 ابزارهای زبان و گفتار
+### 🌍 ۱۱. ترجمه و ابزارهای گفتار
 
-- ترجمهٔ فارسی به انگلیسی و بالعکس.
+- ترجمهٔ فارسی به انگلیسی.
+- ترجمهٔ انگلیسی به فارسی.
 - تشخیص خودکار زبان.
-- اصلاح متن.
+- ترجمهٔ رسمی و طبیعی.
+- ترجمهٔ تخصصی.
+- اصلاح دستور زبان.
+- ترجمهٔ سازگار با زیرنویس.
+- ساخت واژه‌نامهٔ دوزبانه.
 - تبدیل گفتار به متن.
 - تبدیل متن به گفتار.
 
-ترجمه به کلید API معتبر Gemini و اتصال اینترنت نیاز دارد.
+**نیازمندی:** ترجمه به کلید معتبر Gemini و اتصال اینترنت نیاز دارد. قابلیت‌های گفتار نیز به نسخهٔ Chromium/Electron و منابع زبان نصب‌شده وابسته‌اند.
 
-📦 ۲۰۰ ابزار توزیع‌شده
+---
 
-دسته‌بندی| تعداد
-DSP و افکت‌های صوتی| ۴۰
-پردازش میکروفون| ۲۵
-تحلیل موسیقی| ۲۵
-ترجمه و گفتار| ۲۰
-کتابخانه و Metadata| ۲۰
-میکس و مسترینگ| ۲۵
-رابط کاربری و شخصی‌سازی| ۲۰
-ابزارهای حرفه‌ای و خروجی| ۲۵
-مجموع| ۲۰۰
+## 📦 ۲۰۰ ابزار توزیع‌شده
 
-این عدد بیانگر ابزارها، پریست‌ها و تنظیمات قابل‌فراخوانی است، نه ۲۰۰ موتور پردازش مستقل.
+AURA-PRO دارای ۲۰۰ ابزار، عملیات، پریست و تنظیمات قابل‌فراخوانی در هشت گروه اصلی است.
 
-🔬 نسخهٔ 7.5.0 — ارتقای کیفیت DSP
+| دسته‌بندی | تعداد |
+|---|---:|
+| DSP و افکت‌های صوتی | ۴۰ |
+| پردازش میکروفون | ۲۵ |
+| تحلیل موسیقی | ۲۵ |
+| ترجمه و گفتار | ۲۰ |
+| کتابخانه و Metadata | ۲۰ |
+| میکس و مسترینگ | ۲۵ |
+| رابط کاربری و شخصی‌سازی | ۲۰ |
+| ابزارهای حرفه‌ای و خروجی | ۲۵ |
+| **مجموع** | **۲۰۰** |
 
-تمرکز اصلی این نسخه روی کیفیت پردازش صوت و رفتار نرم‌تر موتورهای پردازشی است.
+**توضیح مهم:** عدد ۲۰۰ به ابزارها و تنظیمات توزیع‌شده اشاره دارد؛ نه ۲۰۰ موتور مستقل DSP یا مدل هوش مصنوعی.
 
-- اضافه‌شدن ADAA به اشباع‌سازی tanh.
-- ADAA برای Sound+ Exciter.
-- جبران خودکار Headroom در EQ Native.
-- جبران Headroom در EQ و Tone مسیر Web Audio.
+---
+
+## 🔬 نسخهٔ 7.5.0 — ارتقای کیفیت DSP
+
+نسخهٔ 7.5.0 با تمرکز بر بهبود کیفیت پردازش صوت، کاهش Aliasing و نرم‌تر شدن تغییر پارامترهای زنده توسعه داده شده است.
+
+### مهم‌ترین تغییرات
+
+- اضافه‌شدن ADAA مرتبهٔ اول برای Distortion و Tape Saturation موتور Native.
+- اضافه‌شدن ADAA به اشباع‌سازی مکعبی Sound+ Clarity Exciter.
+- جبران خودکار Headroom در EQ موتور Native.
+- جبران Headroom در EQ، Tone و DBFB مسیر Web Audio.
+- لحاظ‌کردن Preamp در محاسبهٔ Headroom مسیر Web Audio.
 - تغییر تدریجی ضرایب فیلترهای Native.
 - Ramp نرم پارامترهای Web Audio.
-- Oversampling چهاربرابری برای Waveshaperهای منتخب.
-- اضافه‌شدن تست‌های جدید کیفیت DSP.
+- تغییر نرم Wet/Dry.
+- Oversampling چهاربرابری برای Waveshaperهای منتخب Web Audio.
+- اضافه‌شدن تست‌های رگرسیون کیفیت DSP.
 - بدون افزودن وابستگی جدید.
 
-🧪 نتایج آزمون خودکار
+### 📈 بنچمارک عملکرد
 
-<code>198 PASSED · 0 FAILED · 0 SKIPPED</code>
+مقایسهٔ Engine.render در Node.js بین نسخه‌های 7.4.0 و 7.5.0:
 
-- ۱۹۸ تست موفق.
-- صفر تست ناموفق.
-- صفر تست ردشده.
+| سناریو | 7.4.0 | 7.5.0 |
+|---|---:|---:|
+| EQ + Tone | 0.778 ms | 0.633 ms |
+| فیلترهای پیشرفته | 1.430 ms | 1.418 ms |
+| Distortion | 0.916 ms | 1.040 ms |
+| رک کامل ۲۰ افکت | 7.401 ms | 7.219 ms |
 
-محیط آزمایش: Node.js 22.16.0.
+*این مقادیر میانهٔ زمان رندر در بنچمارک کنترل‌شدهٔ Node.js هستند؛ نه درصد مصرف CPU کل برنامه یا عملکرد قطعی روی سخت‌افزار ویندوز.*
 
-موفقیت تست‌های خودکار به معنی اعتبارسنجی سخت‌افزاری نیست. ساخت EXE ویندوز و تست صوتی با دستگاه واقعی در محیط گزارش‌شده انجام نشده است.
+---
 
-🌐 وضعیت انتشار پروژه
+## 🧪 تست‌های خودکار
 
-AURA-PRO در حال حاضر یک صفحهٔ آنلاین عمومی دارد.
+![Tests](https://img.shields.io/badge/Automated_Tests-198_Passed-success?style=for-the-badge)
 
-صفحهٔ آنلاین و نسخهٔ کامل دسکتاپ دو انتشار جداگانه هستند.
+| نتیجه | تعداد |
+|---|---:|
+| موفق | ۱۹۸ |
+| ناموفق | ۰ |
+| ردشده | ۰ |
 
-بخش| وضعیت
-صفحهٔ آنلاین پروژه| عمومی
-بستهٔ کامل سورس دسکتاپ 7.5.0| هنوز عمومی نشده
-نسخهٔ توزیع دسکتاپ ویندوز| هنوز عمومی نشده
+- محیط Node.js نسخهٔ 22.16.0.
+- اجرای مجموعهٔ کامل تست‌های خودکار.
+- تست‌های رگرسیون کیفیت DSP.
+- تست تطبیق WASM و JavaScript.
+- اعتبارسنجی سورس.
+- تست پردازش EQ و FX.
+- تست Remix و کدگذاری صوتی.
 
-بستهٔ کامل دسکتاپ در حال حاضر برای دانلود عمومی منتشر نشده است.
+**محدودیت‌های اعتبارسنجی:**
 
-🔗 لینک‌های رسمی
+- ساخت EXE ویندوز در محیط گزارش‌شده انجام نشده است.
+- اجرای واقعی Electron در آن محیط اعتبارسنجی نشده است.
+- تست میکروفون و سخت‌افزار صوتی واقعی انجام نشده است.
+- تست شنیداری واقعی جزو این اعتبارسنجی خودکار نبوده است.
 
-- "مخزن GitHub" (https://github.com/xparsa070-code/AURA-PRO)
-- "صفحهٔ آنلاین AURA-PRO" (https://xparsa070-code.github.io/AURA-PRO/)
-- "ستاره‌های پروژه" (https://github.com/xparsa070-code/AURA-PRO/stargazers)
-- "گزارش مشکلات و پیشنهادها" (https://github.com/xparsa070-code/AURA-PRO/issues)
+---
 
-⭐ حمایت از AURA-PRO
+## 🧬 فناوری‌های استفاده‌شده
 
-اگر پروژه برایتان جالب است:
+| فناوری | کاربرد |
+|---|---|
+| JavaScript | منطق برنامه و پردازش |
+| HTML5 | رابط کاربری |
+| CSS3 | طراحی رابط و جلوه‌های بصری |
+| C | هسته‌های پردازش صوت |
+| WebAssembly | محاسبات شتاب‌یافته |
+| Electron | معماری دسکتاپ |
+| Web Audio API | پردازش صوت |
+| WebGL | گرافیک سه‌بعدی |
+| Node.js | محیط اجرا و توسعه |
+
+---
+
+## 🖥️ وضعیت انتشار و دسترسی
+
+AURA-PRO دارای یک صفحهٔ آنلاین عمومی و یک بستهٔ جداگانهٔ دسکتاپ است.
+
+این دو انتشار یکسان نیستند.
+
+| بخش | وضعیت فعلی |
+|---|---|
+| صفحهٔ آنلاین پروژه | عمومی |
+| ZIP کامل دسکتاپ 7.5.0 | هنوز منتشر نشده |
+| نسخهٔ Windows Portable EXE | هنوز منتشر نشده |
+| دانلود عمومی بستهٔ کامل | فعلاً در دسترس نیست |
+
+صفحهٔ آنلاین فعلی، صفحهٔ معرفی و Index پروژه است و به‌معنی انتشار نسخهٔ کامل دسکتاپ یا دسترسی به تمام قابلیت‌های موتور Native نیست.
+
+**بستهٔ کامل دسکتاپ هنوز برای دانلود عمومی منتشر نشده است.**
+
+---
+
+## 🔗 لینک‌های رسمی
+
+- [مخزن GitHub](https://github.com/xparsa070-code/AURA-PRO)
+- [صفحهٔ آنلاین AURA-PRO](https://xparsa070-code.github.io/AURA-PRO/)
+- [ستاره‌های GitHub](https://github.com/xparsa070-code/AURA-PRO/stargazers)
+- [گزارش مشکلات](https://github.com/xparsa070-code/AURA-PRO/issues)
+- [پروفایل توسعه‌دهنده](https://github.com/xparsa070-code)
+
+---
+
+## ⭐ حمایت از AURA-PRO
+
+اگر AURA-PRO برایتان جالب یا کاربردی است:
 
 - ⭐ به مخزن GitHub ستاره بدهید.
-- 🍴 پروژهٔ عمومی را Fork کنید.
+- 🍴 مخزن عمومی را Fork کنید.
 - 👀 توسعهٔ آینده را دنبال کنید.
+- 🐛 مشکلات را گزارش دهید.
 - 💡 پیشنهادها و ایده‌های خودتان را مطرح کنید.
 
 هر ستاره به بیشتر دیده‌شدن AURA-PRO کمک می‌کند.
 
-<div align="center">ساخته‌شده با کنجکاوی، مهندسی و علاقه به فناوری.
+---
 
-AURA-PRO
+![Footer](https://capsule-render.vercel.app/api?type=waving&color=0:06b6d4,50:312e81,100:050816&height=130&section=footer)
 
-فراتر از تجربهٔ معمول موسیقی.
+**AURA-PRO**
 
-</div>
+*Built with curiosity, engineering and passion.*
+
+*ساخته‌شده با کنجکاوی، مهندسی و علاقه به فناوری.*
+
