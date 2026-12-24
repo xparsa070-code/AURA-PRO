@@ -406,15 +406,6 @@ The renderer still contains inline scripts, styles and event attributes, so its 
 
 Local music, settings and library data remain on the user's device unless a feature explicitly sends data to an external service. Gemini-powered features require the user's own API key and internet access.
 
-## 🖥️ Platform &amp; Availability
-
-| Component | Status |
-|---|---|
-| Web / PWA preview | Public through GitHub Pages |
-| This repository | Public Web/PWA build, README and screenshots |
-| Complete Electron source package | Separate from this repository |
-| Windows Portable EXE | Built from the complete desktop package; not included in this repository |
-| Native WASAPI/FFmpeg path | Desktop build only |
 
 ## 🚀 Getting Started
 
@@ -425,27 +416,6 @@ Open the public preview:
 **[https://xparsa070-code.github.io/AURA-PRO/](https://xparsa070-code.github.io/AURA-PRO/)**
 
 For local static testing, serve this repository with any static file server. Opening `index.html` directly also works for much of the interface, but PWA installation and service-worker behavior require HTTP or HTTPS.
-
-### Build the desktop application from the complete source package
-
-```bash
-npm install
-npm start
-```
-
-Run the automated tests:
-
-```bash
-npm test
-```
-
-Build the Windows Portable package on Windows:
-
-```bash
-npm run build
-```
-
-The desktop package script runs the source check, the complete test suite and then `electron-builder --win portable`.
 
 ## 🔗 Official Links
 
@@ -674,7 +644,7 @@ CSS سفارشی به‌عنوان لایه ظاهر اضافه می‌شود و
 
 ## 🔐 امنیت و حریم خصوصی
 
-پیکربندی Electron شامل Context Isolation، خاموش بودن Node Integration، Sandbox، Web Security، ممنوعیت محتوای ناامن و Webview، اعتبارسنجی Frame اصلی برای IPCهای حساس، محدودیت Navigation و پنجره‌سازی و اعتبارسنجی محدود Payload صوتی است.
+پیکربندی Electron شامل Context Isolation، خاموش بودن Node Integration، Sandbox، Web Security، ممنوعیت محتوای ناامن و Webview، اعتبارسنجی Frame اصلی برای IPCهای حساس، محدودیت Navigation و پنجره‌سازی و اعتبارسنجی محدود Payload صوتی است
 
 Renderer هنوز Script، Style و Event Attribute داخلی دارد؛ بنابراین CSP برای سازگاری همچنان `'unsafe-inline'` را نگه می‌دارد. این محدودیت شناخته‌شده سخت‌سازی است و گواهی امنیتی محسوب نمی‌شود.
 
@@ -688,16 +658,6 @@ Renderer هنوز Script، Style و Event Attribute داخلی دارد؛ بنا
 
 برای تست محلی، ریپو را با یک Static Server اجرا کنید. باز کردن مستقیم `index.html` بخش زیادی از رابط را اجرا می‌کند، اما نصب PWA و Service Worker به HTTP یا HTTPS نیاز دارند.
 
-در پکیج کامل سورس دسکتاپ:
-
-```bash
-npm install
-npm start
-npm test
-npm run build
-```
-
-دستور Build روی Windows ابتدا بررسی سورس و تست کامل را اجرا می‌کند و سپس بسته Portable را با Electron Builder می‌سازد.
 
 ## 🔗 لینک‌های رسمی
 
@@ -718,6 +678,8 @@ npm run build
 - 💡 ایده و پیشنهاد قابلیت بفرستید.
 
 هر ستاره به دیده‌شدن بیشتر پروژه کمک می‌کند.
+
+
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/xparsa070-code/AURA-PRO/cc1e2d89d9528d0f8feef0c5112a2ca1bbc44e1e/docs/assets/aura-wave.svg" alt="موج متحرک اورا" width="100%" />
