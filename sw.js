@@ -1,20 +1,16 @@
-// AURA Music Player — Service Worker
+// AURA-PRO — Service Worker
 // ============================================================
 // Deploy notes (GitHub Pages):
-// - Every path below is RELATIVE ("./..."), never "/..." — GitHub Pages
+// - Every path below is RELATIVE ("./..."), never "/...". GitHub Pages
 //   project sites serve from a subpath (yourname.github.io/reponame/), and
 //   an absolute "/sw.js" would resolve to the wrong place there.
-// - Bump CACHE_VERSION every time you push a new version of the HTML file.
-//   This is a plain static file with no build step, so there's no
-//   automatic content-hashing to detect changes — the version string is
-//   what tells returning visitors "there's a new one, go get it."
-// - APP_SHELL lists every local file to precache. If your main HTML file
-//   isn't named index.html, change it here AND in manifest.json's
-//   start_url, AND in the <link rel="manifest"> / registerServiceWorker
-//   snippet in the HTML itself.
+// - Bump CACHE_VERSION every time a new HTML build is published. This is a
+//   plain static file with no build step or automatic content hashing, so
+//   the version string tells returning visitors to refresh the app shell.
+// - APP_SHELL lists every local file required for the installable PWA.
 // ============================================================
 
-const CACHE_VERSION = 'v1';
+const CACHE_VERSION = 'v8.5.0';
 const CACHE_NAME = `aura-player-${CACHE_VERSION}`;
 
 const APP_SHELL = [
@@ -38,7 +34,7 @@ self.addEventListener('activate', (event) => {
   event.waitUntil(
     caches.keys()
       .then((keys) => Promise.all(
-        keys.filter((k) => k !== CACHE_NAME).map((k) => caches.delete(k))
+        keys.filter((key) => key !== CACHE_NAME).map((key) => caches.delete(key))
       ))
       .then(() => self.clients.claim())
   );
@@ -47,20 +43,18 @@ self.addEventListener('activate', (event) => {
 self.addEventListener('fetch', (event) => {
   const req = event.request;
 
-  // Only handle GET — everything else (POST, etc.) passes straight through.
+  // Only handle GET. Other methods pass straight through.
   if (req.method !== 'GET') return;
 
-  // Never intercept blob:/data: URLs — that's how uploaded audio and
-  // extracted cover art are served, straight from memory/IndexedDB, and
-  // the service worker can't (and shouldn't) touch those anyway.
+  // Never intercept blob:/data: URLs. Uploaded audio and extracted cover art
+  // are served from memory or IndexedDB and must not enter the cache.
   if (req.url.startsWith('blob:') || req.url.startsWith('data:')) return;
 
   const url = new URL(req.url);
   const sameOrigin = url.origin === self.location.origin;
 
-  // Page navigations: network-first. If you're online, you always get
-  // whatever's actually deployed right now — no "why isn't my fix showing
-  // up" confusion. Falls back to the cached shell only when offline.
+  // Page navigations are network-first so online visitors receive the
+  // currently deployed build. The cached shell is the offline fallback.
   if (req.mode === 'navigate') {
     event.respondWith(
       fetch(req)
@@ -74,9 +68,8 @@ self.addEventListener('fetch', (event) => {
     return;
   }
 
-  // Same-origin static assets (icons, manifest, css/js if you ever split
-  // them out): cache-first, since these only change when you bump
-  // CACHE_VERSION anyway.
+  // Same-origin static assets are cache-first. CACHE_VERSION controls when
+  // they are refreshed as a complete app shell.
   if (sameOrigin) {
     event.respondWith(
       caches.match(req).then((cached) => cached || fetch(req).then((res) => {
@@ -88,9 +81,8 @@ self.addEventListener('fetch', (event) => {
     return;
   }
 
-  // Cross-origin (Google Fonts, etc.): stale-while-revalidate — serve the
-  // cached copy immediately if there is one (fast, works offline), and
-  // quietly refresh the cache in the background for next time.
+  // Cross-origin assets such as Google Fonts use stale-while-revalidate:
+  // serve the cached copy immediately and refresh it in the background.
   event.respondWith(
     caches.match(req).then((cached) => {
       const network = fetch(req).then((res) => {

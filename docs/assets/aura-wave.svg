@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="150" viewBox="0 0 1200 150" role="img" aria-label="Animated AURA audio waveform">
+  <defs>
+    <linearGradient id="wave" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#7c3aed"/>
+      <stop offset=".48" stop-color="#ec4899"/>
+      <stop offset="1" stop-color="#06b6d4"/>
+    </linearGradient>
+    <filter id="glow" x="-20%" y="-60%" width="140%" height="220%">
+      <feGaussianBlur stdDeviation="5" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+  <rect width="1200" height="150" rx="24" fill="#070812"/>
+  <g fill="url(#wave)" filter="url(#glow)">
+    <rect x="42" y="61" width="9" height="28" rx="5"><animate attributeName="height" values="28;72;34;88;28" dur="2.2s" repeatCount="indefinite"/><animate attributeName="y" values="61;39;58;31;61" dur="2.2s" repeatCount="indefinite"/></rect>
+    <rect x="82" y="48" width="9" height="54" rx="5"><animate attributeName="height" values="54;96;42;78;54" dur="1.9s" repeatCount="indefinite"/><animate attributeName="y" values="48;27;54;36;48" dur="1.9s" repeatCount="indefinite"/></rect>
+    <rect x="122" y="66" width="9" height="18" rx="5"><animate attributeName="height" values="18;64;104;46;18" dur="2.5s" repeatCount="indefinite"/><animate attributeName="y" values="66;43;23;52;66" dur="2.5s" repeatCount="indefinite"/></rect>
+    <rect x="162" y="39" width="9" height="72" rx="5"><animate attributeName="height" values="72;38;92;58;72" dur="2.1s" repeatCount="indefinite"/><animate attributeName="y" values="39;56;29;46;39" dur="2.1s" repeatCount="indefinite"/></rect>
+    <rect x="202" y="57" width="9" height="36" rx="5"><animate attributeName="height" values="36;108;52;84;36" dur="2.4s" repeatCount="indefinite"/><animate attributeName="y" values="57;21;49;33;57" dur="2.4s" repeatCount="indefinite"/></rect>
+    <rect x="242" y="45" width="9" height="60" rx="5"><animate attributeName="height" values="60;30;82;112;60" dur="2s" repeatCount="indefinite"/><animate attributeName="y" values="45;60;34;19;45" dur="2s" repeatCount="indefinite"/></rect>
+    <rect x="282" y="63" width="9" height="24" rx="5"><animate attributeName="height" values="24;88;44;70;24" dur="2.6s" repeatCount="indefinite"/><animate attributeName="y" values="63;31;53;40;63" dur="2.6s" repeatCount="indefinite"/></rect>
+    <rect x="322" y="35" width="9" height="80" rx="5"><animate attributeName="height" values="80;48;116;64;80" dur="2.3s" repeatCount="indefinite"/><animate attributeName="y" values="35;51;17;43;35" dur="2.3s" repeatCount="indefinite"/></rect>
+    <rect x="362" y="54" width="9" height="42" rx="5"><animate attributeName="height" values="42;94;36;76;42" dur="1.8s" repeatCount="indefinite"/><animate attributeName="y" values="54;28;57;37;54" dur="1.8s" repeatCount="indefinite"/></rect>
+    <rect x="402" y="42" width="9" height="66" rx="5"><animate attributeName="height" values="66;110;50;90;66" dur="2.7s" repeatCount="indefinite"/><animate attributeName="y" values="42;20;50;30;42" dur="2.7s" repeatCount="indefinite"/></rect>
+    <rect x="442" y="60" width="9" height="30" rx="5"><animate attributeName="height" values="30;74;118;56;30" dur="2.15s" repeatCount="indefinite"/><animate attributeName="y" values="60;38;16;47;60" dur="2.15s" repeatCount="indefinite"/></rect>
+    <rect x="482" y="38" width="9" height="74" rx="5"><animate attributeName="height" values="74;42;98;62;74" dur="2.45s" repeatCount="indefinite"/><animate attributeName="y" values="38;54;26;44;38" dur="2.45s" repeatCount="indefinite"/></rect>
+    <rect x="522" y="52" width="9" height="46" rx="5"><animate attributeName="height" values="46;116;68;88;46" dur="2.05s" repeatCount="indefinite"/><animate attributeName="y" values="52;17;41;31;52" dur="2.05s" repeatCount="indefinite"/></rect>
+    <rect x="562" y="31" width="9" height="88" rx="5"><animate attributeName="height" values="88;56;120;72;88" dur="2.55s" repeatCount="indefinite"/><animate attributeName="y" values="31;47;15;39;31" dur="2.55s" repeatCount="indefinite"/></rect>
+    <rect x="602" y="58" width="9" height="34" rx="5"><animate attributeName="height" values="34;92;48;104;34" dur="1.95s" repeatCount="indefinite"/><animate attributeName="y" values="58;29;51;23;58" dur="1.95s" repeatCount="indefinite"/></rect>
+    <rect x="642" y="44" width="9" height="62" rx="5"><animate attributeName="height" values="62;34;86;54;62" dur="2.35s" repeatCount="indefinite"/><animate attributeName="y" values="44;58;32;48;44" dur="2.35s" repeatCount="indefinite"/></rect>
+    <rect x="682" y="64" width="9" height="22" rx="5"><animate attributeName="height" values="22;78;112;44;22" dur="2.65s" repeatCount="indefinite"/><animate attributeName="y" values="64;36;19;53;64" dur="2.65s" repeatCount="indefinite"/></rect>
+    <rect x="722" y="40" width="9" height="70" rx="5"><animate attributeName="height" values="70;104;58;94;70" dur="2.12s" repeatCount="indefinite"/><animate attributeName="y" values="40;23;46;28;40" dur="2.12s" repeatCount="indefinite"/></rect>
+    <rect x="762" y="56" width="9" height="38" rx="5"><animate attributeName="height" values="38;86;30;72;38" dur="2.42s" repeatCount="indefinite"/><animate attributeName="y" values="56;32;60;39;56" dur="2.42s" repeatCount="indefinite"/></rect>
+    <rect x="802" y="36" width="9" height="78" rx="5"><animate attributeName="height" values="78;52;108;66;78" dur="2.22s" repeatCount="indefinite"/><animate attributeName="y" values="36;49;21;42;36" dur="2.22s" repeatCount="indefinite"/></rect>
+    <rect x="842" y="59" width="9" height="32" rx="5"><animate attributeName="height" values="32;98;54;84;32" dur="1.92s" repeatCount="indefinite"/><animate attributeName="y" values="59;26;48;33;59" dur="1.92s" repeatCount="indefinite"/></rect>
+    <rect x="882" y="46" width="9" height="58" rx="5"><animate attributeName="height" values="58;114;70;96;58" dur="2.52s" repeatCount="indefinite"/><animate attributeName="y" values="46;18;40;27;46" dur="2.52s" repeatCount="indefinite"/></rect>
+    <rect x="922" y="62" width="9" height="26" rx="5"><animate attributeName="height" values="26;72;42;90;26" dur="2.18s" repeatCount="indefinite"/><animate attributeName="y" values="62;39;54;30;62" dur="2.18s" repeatCount="indefinite"/></rect>
+    <rect x="962" y="41" width="9" height="68" rx="5"><animate attributeName="height" values="68;40;100;60;68" dur="2.38s" repeatCount="indefinite"/><animate attributeName="y" values="41;55;25;45;41" dur="2.38s" repeatCount="indefinite"/></rect>
+    <rect x="1002" y="55" width="9" height="40" rx="5"><animate attributeName="height" values="40;90;116;52;40" dur="2.08s" repeatCount="indefinite"/><animate attributeName="y" values="55;30;17;49;55" dur="2.08s" repeatCount="indefinite"/></rect>
+    <rect x="1042" y="37" width="9" height="76" rx="5"><animate attributeName="height" values="76;48;94;64;76" dur="2.48s" repeatCount="indefinite"/><animate attributeName="y" values="37;51;28;43;37" dur="2.48s" repeatCount="indefinite"/></rect>
+    <rect x="1082" y="60" width="9" height="30" rx="5"><animate attributeName="height" values="30;82;46;72;30" dur="1.98s" repeatCount="indefinite"/><animate attributeName="y" values="60;34;52;39;60" dur="1.98s" repeatCount="indefinite"/></rect>
+    <rect x="1122" y="47" width="9" height="56" rx="5"><animate attributeName="height" values="56;102;62;88;56" dur="2.28s" repeatCount="indefinite"/><animate attributeName="y" values="47;24;44;31;47" dur="2.28s" repeatCount="indefinite"/></rect>
+  </g>
+  <text x="600" y="139" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700" letter-spacing="5" fill="#c4b5fd">AURA-PRO · SOUND IN MOTION</text>
+</svg>

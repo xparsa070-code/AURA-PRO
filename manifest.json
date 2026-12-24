@@ -1,34 +1,43 @@
 {
-  "name": "AURA Music Player",
-  "short_name": "AURA",
-  "description": "پلیر موزیک حرفه‌ای با اکولایزر، جلوه‌های صوتی و کتابخانه‌ی محلی",
-  "start_url": "./index.html",
-  "scope": "./",
-  "display": "standalone",
-  "display_override": ["fullscreen", "standalone", "minimal-ui"],
-  "orientation": "portrait",
-  "background_color": "#0f0f17",
-  "theme_color": "#7c3aed",
-  "lang": "fa",
-  "dir": "rtl",
-  "icons": [
-    {
-      "src": "./icon-192.png",
-      "sizes": "192x192",
-      "type": "image/png",
-      "purpose": "any"
-    },
-    {
-      "src": "./icon-512.png",
-      "sizes": "512x512",
-      "type": "image/png",
-      "purpose": "any"
-    },
-    {
-      "src": "./icon-512-maskable.png",
-      "sizes": "512x512",
-      "type": "image/png",
-      "purpose": "maskable"
-    }
-  ]
+    "background_color": "#070812",
+    "categories": [
+        "music",
+        "entertainment"
+    ],
+    "description": "Advanced audio player and creative audio studio \u00b7 \u067e\u0644\u06cc\u0631 \u067e\u06cc\u0634\u0631\u0641\u062a\u0647 \u0648 \u0627\u0633\u062a\u0648\u062f\u06cc\u0648\u06cc \u062e\u0644\u0627\u0642\u0627\u0646\u0647 \u067e\u0631\u062f\u0627\u0632\u0634 \u0635\u062f\u0627",
+    "dir": "rtl",
+    "display": "standalone",
+    "display_override": [
+        "fullscreen",
+        "standalone",
+        "minimal-ui"
+    ],
+    "icons": [
+        {
+            "purpose": "any",
+            "sizes": "192x192",
+            "src": "./icon-192.png",
+            "type": "image/png"
+        },
+        {
+            "purpose": "any",
+            "sizes": "512x512",
+            "src": "./icon-512.png",
+            "type": "image/png"
+        },
+        {
+            "purpose": "maskable",
+            "sizes": "512x512",
+            "src": "./icon-512-maskable.png",
+            "type": "image/png"
+        }
+    ],
+    "id": "./index.html",
+    "lang": "fa",
+    "name": "AURA-PRO",
+    "orientation": "any",
+    "scope": "./",
+    "short_name": "AURA",
+    "start_url": "./index.html",
+    "theme_color": "#7c3aed"
 }
